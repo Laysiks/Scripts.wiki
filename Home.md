@@ -4,6 +4,6 @@ Tutaj będą zamieszczane tak zwane "example",<br /> komendy oraz różne pomocn
 ### Skrypt:Gracze-ZapisDB
 
 _**Przydatne komendy:**_ <br />
-##** /tpto [id]** _Teleport do gracza o danym ID_ 
+** /tpto [id]** _Teleport do gracza o danym ID_ 
 <br/>
-##** /namierz [id]** _Namierznie gracza czerwonym blipem na minimapie_
+** /namierz [id]** _Namierznie gracza czerwonym blipem na minimapie_
